@@ -1,0 +1,116 @@
+/* Base */
+body { font-family: Arial; margin:0; padding:0; background:#f5f5f5; scroll-behavior: smooth; }
+h1,h2,p { margin:0; }
+
+/* Navbar */
+header { position:sticky; top:0; display:flex; justify-content:space-between; align-items:center; padding:15px 30px; background:#0078ff; color:white; z-index:1000; box-shadow:0 3px 10px rgba(0,0,0,0.2);}
+header .logo { font-size:24px; font-weight:bold;}
+.nav-links a { margin:0 12px; color:white; text-decoration:none; font-weight:bold; transition:0.3s;}
+.nav-links a:hover, .nav-links a.active { border-bottom:2px solid #fff;}
+.hamburger { display:none; font-size:30px; cursor:pointer; }
+
+/* Hero */
+#hero { background:#5ac8fa; color:white; text-align:center; padding:120px 20px;}
+.hero-content h1 { font-size:42px; margin-bottom:20px; font-weight:bold;}
+.hero-content p { font-size:20px; margin-bottom:25px;}
+.cta-btn { background:#ff9800; color:white; padding:15px 30px; text-decoration:none; border-radius:10px; font-size:20px; transition:0.3s; display:inline-block;}
+.cta-btn:hover { transform:scale(1.05); background:#e67e22; }
+
+/* Carousel */
+.carousel-container { position:relative; max-width:1000px; margin:30px auto; overflow:hidden; border-radius:15px;}
+.carousel-slide { display:flex; transition:0.5s ease-in-out; }
+.carousel-slide .product-card { min-width:300px; margin:15px; }
+/* Buttons */
+.carousel-container button.prev, .carousel-container button.next { position:absolute; top:50%; transform:translateY(-50%); background:rgba(0,0,0,0.5); border:none; color:white; font-size:28px; padding:10px; border-radius:50%; cursor:pointer;}
+.carousel-container button.prev{left:10px;} .carousel-container button.next{right:10px;}
+
+/* Products Grid */
+.products-grid { display:flex; flex-wrap:wrap; justify-content:center; margin-top:20px;}
+.product-card { background:white; padding:15px; margin:15px; border-radius:15px; box-shadow:0 3px 15px rgba(0,0,0,0.2); text-align:center; opacity:0; transform:translateY(50px);}
+.product-card.visible { opacity:1; transform:translateY(0);}
+.product-card img { width:100%; border-radius:10px;}
+.product-card h3{margin:10px 0; font-size:18px; font-weight:bold;}
+.product-card p{font-size:16px;}
+.product-card button { background:#ff9800; color:white; border:none; padding:10px 20px; border-radius:5px; cursor:pointer; font-weight:bold; transition:0.3s; font-size:16px;}
+.product-card button:hover { transform:scale(1.05); background:#e67e22; }
+
+/* Cart */
+.cart-container { margin:20px 0; }
+.cart-item { background:white; padding:10px; margin-bottom:10px; border-radius:10px; box-shadow:0 2px 8px rgba(0,0,0,0.2);}
+.cart-footer { display:flex; justify-content:space-between; align-items:center; margin-top:15px;}
+.clear-cart-btn { background:#ff4c4c; color:white; padding:10px 15px; border:none; border-radius:5px; cursor:pointer;}
+.clear-cart-btn:hover { background:#e63939; }
+
+/* Checkout */
+#checkout form { display:flex; flex-direction:column; max-width:500px; margin:auto; gap:10px; margin-top:20px;}
+#checkout input, #checkout textarea { padding:10px; border-radius:5px; border:1px solid #ccc; font-size:16px;}
+.checkout-btn { background:#28a745; color:white; border:none; padding:12px 20px; border-radius:5px; font-size:18px; cursor:pointer; transition:0.3s;}
+.checkout-btn:hover { background:#218838; }
+
+/* Responsive */
+@media(max-width:768px){ 
+    .hamburger{display:block;} 
+    .nav-links{display:none; flex-direction:column; background:#0078ff; position:absolute; top:60px; right:0; width:200px; padding:10px;} 
+    .nav-links.open{display:flex;} 
+    .product-card{flex:1 1 100%; margin:10px 0;} 
+}
+/* ===== توسيط العناوين والنصوص لكل Section ===== */
+section {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+/* Products Grid - بطاقات في الوسط */
+.products-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; /* البطاقة في الوسط */
+    margin-top: 20px;
+}
+
+/* Cart Section */
+.cart-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* كل عناصر العربة في الوسط */
+    margin: 20px 0;
+}
+.cart-item {
+    width: 300px; /* ثابت للمنتصف */
+    text-align: center; /* نص البطاقة في الوسط */
+    background:white; 
+    padding:10px; 
+    margin-bottom:10px; 
+    border-radius:10px; 
+    box-shadow:0 2px 8px rgba(0,0,0,0.2);
+}
+.cart-footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* التوتال وزر مسح العربة في الوسط */
+    gap: 10px;
+    margin-top: 15px;
+}
+
+/* Checkout Section */
+#checkout form {
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+    margin: 0 auto; /* يوسيط الفورم */
+    gap: 10px;
+    margin-top: 20px;
+}
+#checkout input, #checkout textarea {
+    text-align: center; /* نصوص الفورم في الوسط */
+}
+#checkout h2 {
+    margin-bottom: 20px;
+}
+
+/* Hero Section */
+#hero .hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* كل الكلام في الوسط */
+}

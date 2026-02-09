@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>MobileStore</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<header id="navbar">
+    <div class="logo">MobileStore</div>
+    <nav class="nav-links">
+        <a href="#featured">المنتجات المميزة</a>
+        <a href="#products">جميع المنتجات</a>
+        <a href="#cart">عربة التسوق</a>
+        <a href="#checkout">إتمام الطلب</a>
+    </nav>
+    <div class="hamburger">&#9776;</div>
+</header>
+
+<!-- Hero Section -->
+<section id="hero">
+    <div class="hero-content">
+        <h1>أفضل الموبايلات والإكسسوارات</h1>
+        <p>تسوق الآن بأحدث العروض وبأفضل الأسعار</p>
+        <a href="#featured" class="cta-btn">تسوق الآن</a>
+    </div>
+</section>
+
+<!-- Featured Products Carousel -->
+<section id="featured">
+    <h2>المنتجات المميزة</h2>
+    <div class="carousel-container">
+        <button class="prev" onclick="moveSlide(-1)">&#10094;</button>
+        <div class="carousel-slide" id="carouselSlide"></div>
+        <button class="next" onclick="moveSlide(1)">&#10095;</button>
+    </div>
+</section>
+
+<!-- Products Section -->
+<section id="products">
+    <h2>جميع المنتجات</h2>
+    <div id="products-container" class="products-grid"></div>
+</section>
+
+<!-- Cart Section -->
+<section id="cart">
+    <h2>عربة التسوق</h2>
+    <div id="cart-container" class="cart-container"></div>
+    <div class="cart-footer">
+        <h3 id="cart-total">الإجمالي: $0</h3>
+        <button onclick="clearCart()" class="clear-cart-btn">مسح العربة</button>
+    </div>
+</section>
+
+<!-- Checkout Section -->
+<section id="checkout">
+    <h2>إتمام الطلب</h2>
+    <form id="checkout-form">
+        <input type="text" placeholder="الاسم الكامل" required>
+        <input type="email" placeholder="البريد الإلكتروني" required>
+        <input type="tel" placeholder="رقم الهاتف" required>
+        <textarea placeholder="عنوانك" required></textarea>
+        <button type="submit" class="checkout-btn">تأكيد الطلب</button>
+    </form>
+    <p id="checkout-message" style="display:none; color:green; margin-top:15px;"></p>
+</section>
+
+<script src="main.js"></script>
+</body>
+</html>
